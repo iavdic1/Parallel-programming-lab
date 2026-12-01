@@ -1,0 +1,43 @@
+
+Assignment 9 - Babel STREAM Results
+
+System:
+CPU: Intel Core i3-2120 @ 3.30 GHz
+GPU: Intel 2nd Generation Integrated Graphics
+OpenMP: Available
+OpenCL: PoCL 6.0 (CPU device)
+CUDA: Not available (no NVIDIA GPU)
+
+Benchmark settings:
+Precision: double
+Iterations: 100
+Total array size: 805.3 MB
+
+CPU - OpenMP
+Copy: 11981.250 MB/s
+Mul: 11954.923 MB/s
+Add: 13298.483 MB/s
+Triad: 13284.454 MB/s
+Dot: 18506.116 MB/s
+
+OpenCL - PoCL (CPU)
+Copy: 12004.931 MB/s
+Mul: 12105.806 MB/s
+Add: 13442.002 MB/s
+Triad: 13372.678 MB/s
+Dot: 1028.383 MB/s
+
+Comparison:
+OpenMP and OpenCL gave similar results in Copy,
+Mul, Add and Triad. OpenCL was slightly faster
+in Triad, while OpenMP was much faster in Dot.
+
+OpenCL was running on the CPU through PoCL,
+not on the integrated GPU.
+
+CUDA could not be tested because this computer
+does not have an NVIDIA GPU or nvcc installed.
+
+Full benchmark outputs:
+omp_results.txt
+ocl_results.txt
